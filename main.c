@@ -3,3 +3,61 @@
            Restaurant_Management_System
 ----------------------------------------------------- 
 */
+
+
+/*
+// Take customer order
+void takeOrder()
+{
+ int i, choice;
+ struct Order *o;
+ if(orderCount >= MAX_ORDER)
+ {
+ printf("\nOrder limit reached!\n");
+ return;
+ }
+ o = &orders[orderCount];
+ o->id = nextOrderID;
+ printf("\nEnter customer name: ");
+ scanf(" %49[^\n]", o->customer);
+ for(i = 0; i < MAX_FOOD; i++)
+ {
+ o->quantity[i] = 0;
+ }
+ displayMenu();
+ printf("How many different food items? ");
+ scanf("%d", &choice);
+ if(choice < 1 || choice > MAX_FOOD)
+ {
+ printf("Invalid number of food items!\n");
+ return;
+ }
+ for(i = 0; i < choice; i++)
+ {
+ int foodChoice, qty;
+ printf("\nEnter food number: ");
+ scanf("%d", &foodChoice);
+ if(foodChoice < 1 || foodChoice > MAX_FOOD)
+ {
+ printf("Invalid food choice!\n");
+ i--;
+ continue;
+ }
+ printf("Enter quantity: ");
+ scanf("%d", &qty);
+ if(qty <= 0)
+ {
+ printf("Invalid quantity!\n");
+ i--;
+ continue;
+ }
+ o->quantity[foodChoice - 1] += qty;
+ }
+ calculateBill(o);
+ printf("\nOrder placed successfully!\n");
+ displayOrder(*o);
+ saveOrder(*o);
+ orderCount++;
+ nextOrderID++;
+}
+*/
