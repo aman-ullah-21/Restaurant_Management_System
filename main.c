@@ -5,6 +5,15 @@
 */
 
 
+// Common part: 
+
+
+
+// Ragib's part:
+
+
+
+// Jabir's part:
 /*
 // Take customer order
 void takeOrder()
@@ -61,3 +70,19 @@ void takeOrder()
  nextOrderID++;
 }
 */
+
+
+
+// Rakin's part:
+
+
+
+// Eshita's part:
+
+
+
+// Aman's part: 
+
+
+
+// Ayesha's part:
