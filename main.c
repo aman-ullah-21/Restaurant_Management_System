@@ -82,7 +82,34 @@ void takeOrder()
 
 
 // Aman's part: 
+// Search order by ID
+void searchOrder()
+{
+           int i, id, found = 0;
 
+           if(orderCount == 0)
+           {
+                      printf("\nNo orders available!\n");
+                      return;
+           }
+
+           printf("\nEnter order ID: ");
+           scanf("%d", &id);
+
+           for(i = 0; i < orderCount; i++)
+                      {
+                                 if(orders[i].id == id)
+                                 {
+                                            displayOrder(orders[i]);
+                                            found = 1;
+                                            break;
+                                 }
+                      }
+           if(found == 0)
+           {
+                      printf("\nOrder not found!\n");
+           }
+}
 
 
 // Ayesha's part:
