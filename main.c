@@ -133,6 +133,15 @@ void searchOrder()
                       printf("\nOrder not found!\n");
            }
 }
+// Save order to file
+void saveOrder(struct Order o)
+{
+           FILE *fp;
+
+           fp = fopen("orders.txt","a");
+
+           
+}
 
 
 // Ayesha's part:
