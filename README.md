@@ -23,32 +23,34 @@ Manual calculations may result in errors, while disorganized record-keeping can 
 
 Therefore, a simple and organized computerized system is needed to manage these basic restaurant activities efficiently.
 
-Our Restaurant Management System aims to address these problems by providing a menu-driven application that organizes food menu management, customer order processing, automatic bill calculation, order details display, order searching, and record keeping.
+Our Restaurant Management System aims to address these problems by providing a menu-driven application that organizes food menu management, customer order processing, automatic bill calculation, order details display, order searching, and record-keeping.
 
 ## 4. Main Objective
 
-The main objective of this project is to develop a simple, user-friendly, and menu-driven Restaurant Management System using the C programming language that can manage basic restaurant activities, process customer orders, calculate bills accurately, and maintain records efficiently.
+The main objective of this project is to develop a simple, user-friendly, and menu-driven Restaurant Management System using the C programming language that can manage basic restaurant operations, process customer orders, calculate bills accurately, display order information, and maintain customer order records efficiently.
 
 ## 5. Specific Objectives
 
 The specific objectives of this project are:
 
-1. **Food Menu Management:** To display available food items along with their prices.
+Food Menu Management: To display available food items along with their names and prices.
 
-2. **Customer Order Processing:** To allow customers to select multiple food items and specify their required quantities.
+Price Management: To provide an option to update the prices of food items when necessary.
 
-3. **Bill Calculation:** To calculate the total bill based on food prices and quantities, including applicable discounts and VAT.
+Customer Order Processing: To allow customers to select multiple food items and specify their required quantities.
 
-4. **Stock Management:** To check food availability and update stock quantities after processing orders.
+Order Validation: To validate customer selections and quantities to prevent invalid order entries.
 
-5. **Input Validation:** To prevent invalid food selections, insufficient stock requests, and other incorrect inputs.
+Bill Calculation: To calculate the subtotal based on selected food items and quantities.
 
-6. **Food Item Searching:** To provide a facility for searching specific food items from the available menu.
+Discount and VAT Calculation: To apply applicable discounts and calculate VAT automatically according to the defined billing rules.
 
-7. **Customer Information Management:** To store relevant customer information, such as customer names and order IDs.
+Order Details Display: To display complete order information, including order ID, customer name, selected food items, quantities, prices, subtotal, discount, VAT, and final bill.
 
-8. **Order Record Management:** To save customer orders and related information in files for future reference.
+Order Searching: To provide an option to search for previously placed orders using their unique order IDs.
 
-9. **Data Retrieval:** To retrieve and display previously saved customer and order information.
+Order Record Management: To store customer order information in a file for future reference.
 
-10. **Application of C Programming Concepts:** To implement fundamental C programming topics through practical features of the system.
+Data Retrieval: To retrieve and display stored order information when required.
+
+Application of C Programming Concepts: To implement fundamental C programming concepts through the practical development of the system.
