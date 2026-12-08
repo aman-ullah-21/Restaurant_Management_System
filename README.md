@@ -2,9 +2,9 @@
 
 ## 1. Project Overview
 
-The Restaurant Management System is a console-based application developed using the C programming language. The main purpose of this project is to simplify basic restaurant operations, including food menu management, customer order processing, bill calculation, and order record management.
+The Restaurant Management System is a console-based application developed using the C programming language. The purpose of this project is to simplify basic restaurant operations, including food menu management, customer order processing, bill calculation, order details display, and order record management.
 
-The system allows users to view available food items, select their desired items, enter quantities, and generate bills automatically. It also provides facilities for searching food items, managing stock, and storing customer and order information using file handling.
+The system lets users view available food items, place orders by selecting items and quantities, calculate bills automatically, and view order details. It also lets users search for previously placed orders using their order IDs and maintain order records through file handling.
 
 This project demonstrates the practical application of fundamental C programming concepts, including input/output operations, variables, data types, operators, conditional statements, loops, arrays, strings, functions, structures, pointers, and file handling.
 
