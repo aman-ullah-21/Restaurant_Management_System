@@ -33,24 +33,24 @@ The main objective of this project is to develop a simple, user-friendly, and me
 
 The specific objectives of this project are:
 
-Food Menu Management: To display available food items along with their names and prices.
+1. Food Menu Management: To display available food items along with their names and prices.
 
-Price Management: To provide an option to update the prices of food items when necessary.
+2. Price Management: To provide an option to update the prices of food items when necessary.
 
-Customer Order Processing: To allow customers to select multiple food items and specify their required quantities.
+3. Customer Order Processing: To allow customers to select multiple food items and specify their required quantities.
 
-Order Validation: To validate customer selections and quantities to prevent invalid order entries.
+4. Order Validation: To validate customer selections and quantities to prevent invalid order entries.
 
-Bill Calculation: To calculate the subtotal based on selected food items and quantities.
+5. Bill Calculation: To calculate the subtotal based on selected food items and quantities.
 
-Discount and VAT Calculation: To apply applicable discounts and calculate VAT automatically according to the defined billing rules.
+6. Discount and VAT Calculation: To apply applicable discounts and calculate VAT automatically according to the defined billing rules.
 
-Order Details Display: To display complete order information, including order ID, customer name, selected food items, quantities, prices, subtotal, discount, VAT, and final bill.
+7. Order Details Display: To display complete order information, including order ID, customer name, selected food items, quantities, prices, subtotal, discount, VAT, and final bill.
 
-Order Searching: To provide an option to search for previously placed orders using their unique order IDs.
+8. Order Searching: To provide an option to search for previously placed orders using their unique order IDs.
 
-Order Record Management: To store customer order information in a file for future reference.
+9. Order Record Management: To store customer order information in a file for future reference.
 
-Data Retrieval: To retrieve and display stored order information when required.
+10. Data Retrieval: To retrieve and display stored order information when required.
 
-Application of C Programming Concepts: To implement fundamental C programming concepts through the practical development of the system.
+11. Application of C Programming Concepts: To implement fundamental C programming concepts through the practical development of the system.
