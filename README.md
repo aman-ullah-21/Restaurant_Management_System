@@ -10,12 +10,11 @@ This project demonstrates the practical application of fundamental C programming
 
 ## 2. Project Background
 
-Restaurants handle several daily activities, such as maintaining food menus, receiving customer orders, calculating bills, and keeping track of order records. Managing these activities manually can become time-consuming, especially when multiple orders are being processed.
+Restaurants perform several daily activities, such as maintaining food menus, receiving customer orders, calculating bills, and keeping track of customer order records. Managing these activities manually can become time-consuming and may create difficulties when handling multiple orders.
 
-To understand how programming can help solve these practical problems, we decided to develop a Restaurant Management System using the C programming language.
+To understand how computer programming can help simplify these activities, we decided to develop a Restaurant Management System using the C programming language.
 
-This project is designed as part of our university C Programming Laboratory course. It provides an opportunity to apply the theoretical concepts of C programming to a real-world scenario while developing a basic restaurant management application.
-
+This project is developed as part of our university C Programming Laboratory course. It provides an opportunity to apply theoretical programming concepts to a practical real-world scenario while developing our problem-solving and programming skills.
 ## 3. Problem Statement
 
 Managing restaurant operations manually can create several difficulties. Calculating bills, maintaining food prices, checking available stock, and recording customer orders require time and attention. Manual calculations may also result in errors, while maintaining order records manually can make it difficult to retrieve previous information.
