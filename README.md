@@ -17,11 +17,13 @@ To understand how computer programming can help simplify these activities, we de
 This project is developed as part of our university C Programming Laboratory course. It provides an opportunity to apply theoretical programming concepts to a practical real-world scenario while developing our problem-solving and programming skills.
 ## 3. Problem Statement
 
-Managing restaurant operations manually can create several difficulties. Calculating bills, maintaining food prices, checking available stock, and recording customer orders require time and attention. Manual calculations may also result in errors, while maintaining order records manually can make it difficult to retrieve previous information.
+Managing restaurant activities manually can create several difficulties. Customers' orders need to be recorded properly, food quantities must be calculated, and bills must be prepared accurately. Maintaining previous order records and searching for specific orders can also become challenging when information is stored manually.
 
-Therefore, a simple and organized computerized system is needed to manage these basic restaurant activities.
+Manual calculations may result in errors, while disorganized record-keeping can make retrieving previous order information difficult.
 
-Our Restaurant Management System aims to address these problems by providing a menu-driven application that automates food ordering, bill calculation, basic stock management, and record keeping.
+Therefore, a simple and organized computerized system is needed to manage these basic restaurant activities efficiently.
+
+Our Restaurant Management System aims to address these problems by providing a menu-driven application that organizes food menu management, customer order processing, automatic bill calculation, order details display, order searching, and record keeping.
 
 ## 4. Main Objective
 
