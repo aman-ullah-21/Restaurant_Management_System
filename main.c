@@ -40,7 +40,7 @@ void updatePrice();
 void saveOrder(struct Order o);
 
 
-// Ragib's part:
+// Written by: Ragib Sindid Priam (2631108042)
 // Display food menu
 void displayMenu()
 {
@@ -78,7 +78,7 @@ printf("\nFood price updated successfully!\n");
 }
 
 
-// Jabir's part:
+// Written by: Abdur Rahman Jabir (2631530642)
 
 // Take customer order
 void takeOrder()
@@ -137,11 +137,11 @@ void takeOrder()
 
 
 
-// Rakin's part:
+// Written by: Rakin Muhtasim (2633410042)
 
 
 
-// Eshita's part:
+// Written by: Naureen Mahmud Eshita (2633169042)
 // Display order details
 void displayOrder(struct Order o)
 {
@@ -168,7 +168,7 @@ void displayOrder(struct Order o)
     printf("==================================\n");
 }
 
-// Aman's part: 
+// Written by: Aman Ullah (2632198042)
 // Search order by ID
 void searchOrder()
 {
@@ -208,7 +208,7 @@ void saveOrder(struct Order o)
 }
 
 
-// Ayesha's part:
+// Written by: Aysha Afzal Vabna (2631314642)
 
 // Main function
 int main()
