@@ -41,7 +41,41 @@ void saveOrder(struct Order o);
 
 
 // Ragib's part:
-
+// Display food menu
+void displayMenu()
+{
+int i;
+printf("\n========== FOOD MENU ==========\n");
+for(i = 0; i < MAX_FOOD; i++)
+{
+printf("%d. %-15s Tk. %.2f\n",
+i + 1, menu[i].name, menu[i].price);
+}
+printf("===============================\n");
+}
+// Update food price
+void updatePrice()
+{
+int choice;
+float newPrice;
+displayMenu();
+printf("Enter food number to update: ");
+scanf("%d", &choice);
+if(choice < 1 || choice > MAX_FOOD)
+{
+printf("Invalid food choice!\n");
+return;
+}
+printf("Enter new price: ");
+scanf("%f", &newPrice);
+if(newPrice <= 0)
+{
+printf("Invalid price!\n");
+return;
+}
+menu[choice - 1].price = newPrice;
+printf("\nFood price updated successfully!\n");
+}
 
 
 // Jabir's part:
