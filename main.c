@@ -4,6 +4,59 @@
 
 
 // Written by: Ragib Sindid Priam (2631108042)
+// Display food menu
+void displayMenu()
+{
+    int i;
+    printf("\n========== FOOD MENU ==========\n");
+    for (i = 0; i < MAX_FOOD; i++)
+    {
+        printf("%d. %-15s Tk. %.2f\n",
+               i + 1, menu[i].name, menu[i].price);
+    }
+    printf("===============================\n");
+}
+
+// Update food price
+void updatePrice()
+{
+    int choice;
+    float newPrice;
+    displayMenu();
+
+    printf("Enter food number to update: ");
+    if (scanf("%d", &choice) != 1)
+    {
+        printf("Invalid input! Please enter a number.\n");
+        clearInputBuffer();
+        return;
+    }
+    clearInputBuffer();
+
+    if (choice < 1 || choice > MAX_FOOD)
+    {
+        printf("Invalid food choice!\n");
+        return;
+    }
+
+    printf("Enter new price: ");
+    if (scanf("%f", &newPrice) != 1)
+    {
+        printf("Invalid input! Please enter a valid price.\n");
+        clearInputBuffer();
+        return;
+    }
+    clearInputBuffer();
+
+    if (newPrice <= 0)
+    {
+        printf("Invalid price!\n");
+        return;
+    }
+
+    menu[choice - 1].price = newPrice;
+    printf("\nFood price updated successfully!\n");
+}
 
 
 
