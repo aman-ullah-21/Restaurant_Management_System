@@ -202,39 +202,44 @@ void displayOrder(struct Order o)
 // Search order by ID
 void searchOrder()
 {
-           int i, id, found = 0;
-
-           if(orderCount == 0)
-           {
-                      printf("\nNo orders available!\n");
-                      return;
-           }
-
-           printf("\nEnter order ID: ");
-           scanf("%d", &id);
-
-           for(i = 0; i < orderCount; i++)
-                      {
-                                 if(orders[i].id == id)
-                                 {
-                                            displayOrder(orders[i]);
-                                            found = 1;
-                                            break;
-                                 }
-                      }
-           if(found == 0)
-           {
-                      printf("\nOrder not found!\n");
-           }
+    int id, i, found = 0;
+    if(orderCount == 0)
+    {
+        printf("\nNo orders available!\n");
+        return;
+    }
+    printf("\nEnter Order ID: ");
+    scanf("%d", &id);
+    for(i = 0; i < orderCount; i++)
+    {
+        if(orders[i].id == id)
+        {
+            displayOrder(orders[i]);
+            found = 1; 
+            break;
+        }
+    }
+    if(found == 0)
+    {
+        printf("\nOrder not found!\n");
+    }
 }
+
 // Save order to file
 void saveOrder(struct Order o)
 {
-           FILE *fp;
-
-           fp = fopen("orders.txt","a");
-
-           
+    FILE *fp;
+    fp = fopen("orders.txt", "a");
+    if(fp == NULL)
+    {
+        printf("Unable to save order to file!\n");
+        return;
+    }
+    fprintf(fp, "Order ID: %d\n", o.id);
+    fprintf(fp, "Customer: %s\n", o.customer);
+    fprintf(fp, "Total Bill: Tk. %.2f\n", o.total);
+    fprintf(fp, "---------------------------\n");
+    fclose(fp);
 }
 
 
