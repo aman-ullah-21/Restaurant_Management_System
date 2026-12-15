@@ -45,8 +45,74 @@ void calculateBill(struct Order *o)
 
 
 
-// Written by: Aman Ullah (2632198042)
 
+// Written by: Aman Ullah (2632198042)
+// Search order by ID
+void searchOrder()
+{
+    int id, i, found = 0;
+    if (orderCount == 0)
+    {
+        printf("\nNo orders available!\n");
+        return;
+    }
+
+    printf("\nEnter Order ID: ");
+    if (scanf("%d", &id) != 1)
+    {
+        printf("\nInvalid input! Please enter a numeric Order ID.\n");
+        clearInputBuffer();
+        return;
+    }
+    clearInputBuffer();
+
+    for (i = 0; i < orderCount; i++)
+    {
+        if (orders[i].id == id)
+        {
+            displayOrder(orders[i]);
+            found = 1;
+            break;
+        }
+    }
+
+    if (found == 0)
+    {
+        printf("\nOrder not found!\n");
+    }
+}
+
+// Save order to file
+void saveOrder(struct Order o)
+{
+    int i;
+    FILE *fp;
+    fp = fopen("orders.txt", "a");
+    if (fp == NULL)
+    {
+        printf("Unable to save order to file!\n");
+        return;
+    }
+
+    fprintf(fp, "Order ID: %d\n", o.id);
+    fprintf(fp, "Customer: %s\n", o.customer);
+    for (i = 0; i < MAX_FOOD; i++)
+    {
+        if (o.quantity[i] > 0)
+        {
+            fprintf(fp, "  %s x %d = Tk. %.2f\n",
+                    menu[i].name,
+                    o.quantity[i],
+                    o.itemPrice[i] * o.quantity[i]);
+        }
+    }
+    fprintf(fp, "Subtotal: Tk. %.2f\n", o.subtotal);
+    fprintf(fp, "Discount: Tk. %.2f\n", o.discount);
+    fprintf(fp, "VAT (5%%): Tk. %.2f\n", o.vat);
+    fprintf(fp, "Total Bill: Tk. %.2f\n", o.total);
+    fprintf(fp, "---------------------------\n");
+    fclose(fp);
+}
     
 
 
