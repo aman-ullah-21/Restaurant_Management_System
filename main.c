@@ -8,7 +8,89 @@
 
 
 // Written by: Abdur Rahman Jabir (2631530642)
-
+// Take customer order
+void takeOrder()
+{
+   int i, choice;
+   struct Order *o;
+   if (orderCount >= MAX_ORDER)
+   {
+       printf("\nOrder limit reached!\n");
+       return;
+   }
+   o = &orders[orderCount];
+   o->id = nextOrderID;
+   printf("\nEnter customer name: ");
+   scanf(" %49[^\n]", o->customer);
+   clearInputBuffer();
+   for (i = 0; i < MAX_FOOD; i++)
+   {
+       o->quantity[i] = 0;
+       o->itemPrice[i] = 0.0f;
+   }
+   displayMenu();
+   printf("How many different food items? ");
+   if (scanf("%d", &choice) != 1)
+   {
+       printf("Invalid input! Please enter a number.\n");
+       clearInputBuffer();
+       return;
+   }
+   clearInputBuffer();
+   if (choice < 1 || choice > MAX_FOOD)
+   {
+       printf("Invalid number of food items!\n");
+       return;
+   }
+   for (i = 0; i < choice; i++)
+   {
+       int foodChoice, qty;
+       printf("\nEnter food number: ");
+       if (scanf("%d", &foodChoice) != 1)
+       {
+           printf("Invalid input! Please enter a number.\n");
+           clearInputBuffer();
+           i--;
+           continue;
+       }
+       clearInputBuffer();
+       if (foodChoice < 1 || foodChoice > MAX_FOOD)
+       {
+           printf("Invalid food choice!\n");
+           i--;
+           continue;
+       }
+       if (o->quantity[foodChoice - 1] > 0)
+       {
+           printf("This item is already added! Choose another item.\n");
+           i--;
+           continue;
+       }
+       printf("Enter quantity: ");
+       if (scanf("%d", &qty) != 1)
+       {
+           printf("Invalid input! Please enter a number.\n");
+           clearInputBuffer();
+           i--;
+           continue;
+       }
+       clearInputBuffer();
+       if (qty <= 0)
+       {
+           printf("Invalid quantity!\n");
+           i--;
+           continue;
+       }
+       o->quantity[foodChoice - 1] = qty;
+       o->itemPrice[foodChoice - 1] = menu[foodChoice - 1].price;
+   }
+   calculateBill(o);
+   printf("\nOrder placed successfully!\n");
+   displayOrder(*o);
+   saveOrder(*o);
+   orderCount++;
+   nextOrderID++;
+}
 
 
 
