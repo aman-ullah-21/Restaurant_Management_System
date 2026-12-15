@@ -2,13 +2,16 @@
 // Common part: 
 #include <stdio.h>
 #include <string.h>
+
 #define MAX_FOOD 5
 #define MAX_ORDER 100
+
 struct Food
 {
 char name[30];
 float price;
 };
+
 struct Order
 {
 int id;
@@ -19,6 +22,7 @@ float discount;
 float vat;
 float total;
 };
+
 struct Food menu[MAX_FOOD] =
 {
 {"Burger", 250},
@@ -27,6 +31,7 @@ struct Food menu[MAX_FOOD] =
 {"Sandwich", 150},
 {"Coffee", 100}
 };
+
 struct Order orders[MAX_ORDER];
 int orderCount = 0;
 int nextOrderID = 1;
