@@ -200,35 +200,6 @@ void takeOrder()
 }
 
 
-
-// Written by: Naureen Mahmud Eshita (2633169042)
-// Display order details
-void displayOrder(struct Order o)
-{
-    int i;
-    printf("\n========== ORDER DETAILS ==========\n");
-    printf("Order ID: %d\n", o.id);
-    printf("Customer: %s\n", o.customer);
-    printf("\nFood             Qty       Price\n");
-    for (i = 0; i < MAX_FOOD; i++)
-    {
-        if (o.quantity[i] > 0)
-        {
-            printf("%-16s %-9d Tk. %.2f\n",
-                   menu[i].name,
-                   o.quantity[i],
-                   o.itemPrice[i] * o.quantity[i]);
-        }
-    }
-    printf("----------------------------------\n");
-    printf("Subtotal:       Tk. %.2f\n", o.subtotal);
-    printf("Discount:       Tk. %.2f\n", o.discount);
-    printf("VAT (5%%):       Tk. %.2f\n", o.vat);
-    printf("Total Bill:     Tk. %.2f\n", o.total);
-    printf("==================================\n");
-}
-
-
 // Written by: Rakin Muhtasim (2633410042)
 // Calculate bill
 void calculateBill(struct Order *o)
@@ -281,10 +252,6 @@ void displayOrder(struct Order o)
     printf("Total Bill:     Tk. %.2f\n", o.total);
     printf("==================================\n");
 }
-
-
-
-
 
 
 // Written by: Aman Ullah (2632198042)
