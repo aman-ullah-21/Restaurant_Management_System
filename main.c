@@ -1,5 +1,59 @@
 
 // Common part: 
+#include <stdio.h>
+#include <string.h>
+
+#define MAX_FOOD 5
+#define MAX_ORDER 100
+
+struct Food
+{
+    char name[30];
+    float price;
+};
+
+struct Order
+{
+    int id;
+    char customer[50];
+    int quantity[MAX_FOOD];
+    float itemPrice[MAX_FOOD];
+    float subtotal;
+    float discount;
+    float vat;
+    float total;
+};
+
+struct Food menu[MAX_FOOD] =
+{
+    {"Burger", 250},
+    {"Pizza", 500},
+    {"Pasta", 300},
+    {"Sandwich", 150},
+    {"Coffee", 100}
+};
+struct Order orders[MAX_ORDER];
+int orderCount = 0;
+int nextOrderID = 1;
+
+// Function declarations
+void clearInputBuffer();
+void displayMenu();
+void takeOrder();
+void calculateBill(struct Order *o);
+void displayOrder(struct Order o);
+void searchOrder();
+void updatePrice();
+void saveOrder(struct Order o);
+
+// Clear leftover characters from input buffer
+void clearInputBuffer()
+{
+    int c;
+    while ((c = getchar()) != '\n' && c != EOF)
+    {
+    }
+}
 
 
 
