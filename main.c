@@ -308,10 +308,7 @@ void saveOrder(struct Order o)
     {
         if (o.quantity[i] > 0)
         {
-            fprintf(fp, "  %s x %d = Tk. %.2f\n",
-                    menu[i].name,
-                    o.quantity[i],
-                    o.itemPrice[i] * o.quantity[i]);
+            fprintf(fp, "  %s x %d = Tk. %.2f\n", menu[i].name, o.quantity[i], o.itemPrice[i] * o.quantity[i]);
         }
     }
     fprintf(fp, "Subtotal: Tk. %.2f\n", o.subtotal);
